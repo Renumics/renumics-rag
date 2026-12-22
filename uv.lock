@@ -43,24 +43,24 @@ resolution-markers = [
     "python_full_version == '3.12.*' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
 ]
 conflicts = [[
@@ -1452,11 +1452,11 @@ wheels = [
 
 [[package]]
 name = "filelock"
-version = "3.32.3"
+version = "4.3.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/7d/64/a02e6765de08964ed371eca577870593245afc9dfac16d037de7c10d18e6/filelock-3.32.3.tar.gz", hash = "sha256:0ffa185a3540854c95caa7fa76b76cb219d907415e2c5dc9af25fd970563487f", size = 218135, upload-time = "2026-08-13T16:00:05.577Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6c/bf/a895b0b8e83d0a64d134f658e393e83998abfc22bbb8b58181ce55268706/filelock-4.3.0.tar.gz", hash = "sha256:143407310acf479e82d88068e3b9a6486f45fb410c0ed8729fe7359eaabeb6f1", size = 742199, upload-time = "2026-11-22T02:15:03.187Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a7/8e/50f46a9c0ce8d2861a394c1347caae037ea0431d2f67d7feb151cbc4649a/filelock-3.32.3-py3-none-any.whl", hash = "sha256:7f0ca4bcc0e181c60dbbd8aa9ab5b120ebb99e4e064e83636340056f833a1f09", size = 98901, upload-time = "2026-08-13T16:00:03.974Z" },
+    { url = "https://files.pythonhosted.org/packages/68/66/870b527908a06c7ec0e91239bd2c4d0bb22921efd4f915428b4e47d461a6/filelock-4.3.0-py3-none-any.whl", hash = "sha256:f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979", size = 244553, upload-time = "2026-11-22T02:15:01.667Z" },
 ]
 
 [[package]]
@@ -1991,24 +1991,24 @@ version = "2026.3.6"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
 ]
 dependencies = [
@@ -3872,24 +3872,24 @@ version = "2.4.6"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d0/ad/fed0499ce6a338d2a03ebae59cd15093910c8875328855781952abf6c2fe/numpy-2.4.6.tar.gz", hash = "sha256:f3a3570c4a2a16746ac2c31a7c7c7b0c186b95ce902e33db6f28094ed7387dda", size = 20735807, upload-time = "2026-05-18T23:37:14.07Z" }
@@ -6545,24 +6545,24 @@ version = "1.17.1"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
 ]
 dependencies = [
@@ -7214,24 +7214,24 @@ version = "2026.3.3"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra == 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'darwin' and extra == 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32' and extra != 'extra-12-renumics-rag-hf-cpu' and extra != 'extra-12-renumics-rag-hf-cu130'",
 ]
 dependencies = [
@@ -7444,10 +7444,10 @@ resolution-markers = [
     "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 dependencies = [
@@ -7508,10 +7508,10 @@ resolution-markers = [
     "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.12.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 dependencies = [
@@ -7571,10 +7571,10 @@ resolution-markers = [
     "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 dependencies = [
@@ -7652,10 +7652,10 @@ resolution-markers = [
     "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 wheels = [
@@ -7699,10 +7699,10 @@ resolution-markers = [
     "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.12.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 wheels = [
@@ -7740,10 +7740,10 @@ resolution-markers = [
     "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 wheels = [
@@ -7807,10 +7807,10 @@ resolution-markers = [
     "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.12.*' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'darwin' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 dependencies = [
@@ -7855,10 +7855,10 @@ resolution-markers = [
     "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.12.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'win32'",
-    "python_full_version < '3.11.5' and sys_platform == 'win32'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform == 'emscripten'",
-    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version >= '3.11.5' and python_full_version < '3.12' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'win32'",
+    "python_full_version < '3.11.5' and sys_platform == 'emscripten'",
     "python_full_version < '3.11.5' and sys_platform != 'emscripten' and sys_platform != 'win32'",
 ]
 dependencies = [
@@ -8113,7 +8113,7 @@ wheels = [
 
 [[package]]
 name = "unstructured"
-version = "0.27.34"
+version = "0.27.39"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "beautifulsoup4" },
@@ -8143,9 +8143,9 @@ dependencies = [
     { name = "unstructured-client" },
     { name = "wrapt" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/10/1a/932f62b4c5360e8ecd5699ad4c3e9e48e50c7f432693cbacd161989fb70d/unstructured-0.27.34.tar.gz", hash = "sha256:fb1e4818a4f8e71c46591f66cf3810201d4a5833d63807269d3ca70c328f1c51", size = 1604862, upload-time = "2026-10-22T19:02:06.025Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/44/1f/67deb108458fd56639687f63cfdc0784bbd17e343bf4ee3e46f506d3fe24/unstructured-0.27.39.tar.gz", hash = "sha256:9bc9d13a7000fe0726ff1a7550e931f2b3b0049fe1566b4b279d3da13960a8be", size = 1630981, upload-time = "2026-12-02T00:33:24.28Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1c/14/8ce9ee4281cc9600fff5fce2fdec44969cb76a919d939e214997af291987/unstructured-0.27.34-py3-none-any.whl", hash = "sha256:fde06cbd051b98da9bc4f4765a04f228c90ae3e7053c95aa7091732a9968d60d", size = 1666471, upload-time = "2026-10-22T19:02:03.53Z" },
+    { url = "https://files.pythonhosted.org/packages/6d/17/26852e551c3c2264e16ebeae19a72959d08809608fff01e22e82ce028652/unstructured-0.27.39-py3-none-any.whl", hash = "sha256:18a02312c801ff34a3b5af40d1dee85771d82aa6d6d7f8e07e838114895bf9ca", size = 1692626, upload-time = "2026-12-02T00:33:22.325Z" },
 ]
 
 [[package]]
